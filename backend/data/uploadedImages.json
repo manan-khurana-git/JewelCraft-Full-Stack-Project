@@ -1,0 +1,376 @@
+{
+  "totalProducts": 20,
+  "successfulImages": 62,
+  "failedImages": 0,
+  "products": [
+    {
+      "name": "Golden Solitaire Ring",
+      "slug": "golden-solitaire-ring",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184072/jewelcraft/rings/golden-solitaire-ring/front.webp",
+          "publicId": "jewelcraft/rings/golden-solitaire-ring/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184073/jewelcraft/rings/golden-solitaire-ring/alternate-angle.webp",
+          "publicId": "jewelcraft/rings/golden-solitaire-ring/alternate-angle"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184073/jewelcraft/rings/golden-solitaire-ring/side.webp",
+          "publicId": "jewelcraft/rings/golden-solitaire-ring/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184075/jewelcraft/rings/golden-solitaire-ring/closeup.webp",
+          "publicId": "jewelcraft/rings/golden-solitaire-ring/closeup"
+        }
+      ]
+    },
+    {
+      "name": "Golden Crossover Sparkle Ring",
+      "slug": "golden-crossover-sparkle-ring",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184076/jewelcraft/rings/golden-crossover-sparkle-ring/front.png",
+          "publicId": "jewelcraft/rings/golden-crossover-sparkle-ring/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184077/jewelcraft/rings/golden-crossover-sparkle-ring/side.png",
+          "publicId": "jewelcraft/rings/golden-crossover-sparkle-ring/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184078/jewelcraft/rings/golden-crossover-sparkle-ring/closeup.png",
+          "publicId": "jewelcraft/rings/golden-crossover-sparkle-ring/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184079/jewelcraft/rings/golden-crossover-sparkle-ring/lifestyle.png",
+          "publicId": "jewelcraft/rings/golden-crossover-sparkle-ring/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Royal Pink Radiance Ring",
+      "slug": "royal-pink-radiance-ring",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184080/jewelcraft/rings/royal-pink-radiance-ring/front.png",
+          "publicId": "jewelcraft/rings/royal-pink-radiance-ring/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184082/jewelcraft/rings/royal-pink-radiance-ring/side.png",
+          "publicId": "jewelcraft/rings/royal-pink-radiance-ring/side"
+        }
+      ]
+    },
+    {
+      "name": "Golden Whisper Solitaire Ring",
+      "slug": "golden-whisper-solitaire-ring",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184082/jewelcraft/rings/golden-whisper-solitaire-ring/front.jpg",
+          "publicId": "jewelcraft/rings/golden-whisper-solitaire-ring/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184083/jewelcraft/rings/golden-whisper-solitaire-ring/side.jpg",
+          "publicId": "jewelcraft/rings/golden-whisper-solitaire-ring/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184084/jewelcraft/rings/golden-whisper-solitaire-ring/closeup.jpg",
+          "publicId": "jewelcraft/rings/golden-whisper-solitaire-ring/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184085/jewelcraft/rings/golden-whisper-solitaire-ring/lifestyle.jpg",
+          "publicId": "jewelcraft/rings/golden-whisper-solitaire-ring/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Pearl Drop Elegance Necklace",
+      "slug": "pearl-drop-elegance-necklace",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184085/jewelcraft/necklaces/pearl-drop-elegance-necklace/front.jpg",
+          "publicId": "jewelcraft/necklaces/pearl-drop-elegance-necklace/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184086/jewelcraft/necklaces/pearl-drop-elegance-necklace/full-set.jpg",
+          "publicId": "jewelcraft/necklaces/pearl-drop-elegance-necklace/full-set"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184087/jewelcraft/necklaces/pearl-drop-elegance-necklace/lifestyle.jpg",
+          "publicId": "jewelcraft/necklaces/pearl-drop-elegance-necklace/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Royal Heritage Gold Choker Set",
+      "slug": "royal-heritage-gold-choker-set",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184088/jewelcraft/necklaces/royal-heritage-gold-choker-set/front.jpg",
+          "publicId": "jewelcraft/necklaces/royal-heritage-gold-choker-set/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184088/jewelcraft/necklaces/royal-heritage-gold-choker-set/full-set.jpg",
+          "publicId": "jewelcraft/necklaces/royal-heritage-gold-choker-set/full-set"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184089/jewelcraft/necklaces/royal-heritage-gold-choker-set/lifestyle.jpg",
+          "publicId": "jewelcraft/necklaces/royal-heritage-gold-choker-set/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Temple Radiance Necklace Set",
+      "slug": "golden-temple-radiance-necklace-set",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184090/jewelcraft/necklaces/golden-temple-radiance-necklace-set/front.jpg",
+          "publicId": "jewelcraft/necklaces/golden-temple-radiance-necklace-set/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184090/jewelcraft/necklaces/golden-temple-radiance-necklace-set/full-set.jpg",
+          "publicId": "jewelcraft/necklaces/golden-temple-radiance-necklace-set/full-set"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184091/jewelcraft/necklaces/golden-temple-radiance-necklace-set/lifestyle.jpg",
+          "publicId": "jewelcraft/necklaces/golden-temple-radiance-necklace-set/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Emerald Majesty Royal Necklace Set",
+      "slug": "emerald-majesty-royal-necklace-set",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184092/jewelcraft/necklaces/emerald-majesty-royal-necklace-set/front.jpg",
+          "publicId": "jewelcraft/necklaces/emerald-majesty-royal-necklace-set/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184093/jewelcraft/necklaces/emerald-majesty-royal-necklace-set/full-set.jpg",
+          "publicId": "jewelcraft/necklaces/emerald-majesty-royal-necklace-set/full-set"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184094/jewelcraft/necklaces/emerald-majesty-royal-necklace-set/lifestyle.jpg",
+          "publicId": "jewelcraft/necklaces/emerald-majesty-royal-necklace-set/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Floral Charm Earrings",
+      "slug": "golden-floral-charm-earrings",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184094/jewelcraft/earrings/golden-floral-charm-earrings/front.jpg",
+          "publicId": "jewelcraft/earrings/golden-floral-charm-earrings/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184095/jewelcraft/earrings/golden-floral-charm-earrings/lifestyle.jpg",
+          "publicId": "jewelcraft/earrings/golden-floral-charm-earrings/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Royal Golden Jhumka Drops",
+      "slug": "royal-golden-jhumka-drops",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184096/jewelcraft/earrings/royal-golden-jhumka-drops/front.jpg",
+          "publicId": "jewelcraft/earrings/royal-golden-jhumka-drops/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184097/jewelcraft/earrings/royal-golden-jhumka-drops/lifestyle.jpg",
+          "publicId": "jewelcraft/earrings/royal-golden-jhumka-drops/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Royal Multicolor Cascade Earrings",
+      "slug": "royal-multicolor-cascade-earrings",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184098/jewelcraft/earrings/royal-multicolor-cascade-earrings/front.jpg",
+          "publicId": "jewelcraft/earrings/royal-multicolor-cascade-earrings/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184099/jewelcraft/earrings/royal-multicolor-cascade-earrings/lifestyle.jpg",
+          "publicId": "jewelcraft/earrings/royal-multicolor-cascade-earrings/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Emerald Pearl Grace Earrings",
+      "slug": "emerald-pearl-grace-earrings",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184100/jewelcraft/earrings/emerald-pearl-grace-earrings/front.jpg",
+          "publicId": "jewelcraft/earrings/emerald-pearl-grace-earrings/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184101/jewelcraft/earrings/emerald-pearl-grace-earrings/lifestyle.jpg",
+          "publicId": "jewelcraft/earrings/emerald-pearl-grace-earrings/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Blossom Charm Bracelet",
+      "slug": "golden-blossom-charm-bracelet",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184102/jewelcraft/bracelets/golden-blossom-charm-bracelet/front.jpg",
+          "publicId": "jewelcraft/bracelets/golden-blossom-charm-bracelet/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184102/jewelcraft/bracelets/golden-blossom-charm-bracelet/side.jpg",
+          "publicId": "jewelcraft/bracelets/golden-blossom-charm-bracelet/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184104/jewelcraft/bracelets/golden-blossom-charm-bracelet/closeup.jpg",
+          "publicId": "jewelcraft/bracelets/golden-blossom-charm-bracelet/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184104/jewelcraft/bracelets/golden-blossom-charm-bracelet/lifestyle.jpg",
+          "publicId": "jewelcraft/bracelets/golden-blossom-charm-bracelet/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Lavender Sparkle Chain Bracelet",
+      "slug": "lavender-sparkle-chain-bracelet",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184105/jewelcraft/bracelets/lavender-sparkle-chain-bracelet/front.jpg",
+          "publicId": "jewelcraft/bracelets/lavender-sparkle-chain-bracelet/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184106/jewelcraft/bracelets/lavender-sparkle-chain-bracelet/side.jpg",
+          "publicId": "jewelcraft/bracelets/lavender-sparkle-chain-bracelet/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184107/jewelcraft/bracelets/lavender-sparkle-chain-bracelet/closeup.jpg",
+          "publicId": "jewelcraft/bracelets/lavender-sparkle-chain-bracelet/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184108/jewelcraft/bracelets/lavender-sparkle-chain-bracelet/lifestyle.jpg",
+          "publicId": "jewelcraft/bracelets/lavender-sparkle-chain-bracelet/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Infinity Link Bracelet",
+      "slug": "golden-infinity-link-bracelet",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184109/jewelcraft/bracelets/golden-infinity-link-bracelet/front.jpg",
+          "publicId": "jewelcraft/bracelets/golden-infinity-link-bracelet/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184110/jewelcraft/bracelets/golden-infinity-link-bracelet/side.jpg",
+          "publicId": "jewelcraft/bracelets/golden-infinity-link-bracelet/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184111/jewelcraft/bracelets/golden-infinity-link-bracelet/closeup.jpg",
+          "publicId": "jewelcraft/bracelets/golden-infinity-link-bracelet/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184113/jewelcraft/bracelets/golden-infinity-link-bracelet/lifestyle.jpg",
+          "publicId": "jewelcraft/bracelets/golden-infinity-link-bracelet/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Serenity Link Bracelet",
+      "slug": "golden-serenity-link-bracelet",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184114/jewelcraft/bracelets/golden-serenity-link-bracelet/front.jpg",
+          "publicId": "jewelcraft/bracelets/golden-serenity-link-bracelet/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184115/jewelcraft/bracelets/golden-serenity-link-bracelet/side.jpg",
+          "publicId": "jewelcraft/bracelets/golden-serenity-link-bracelet/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184115/jewelcraft/bracelets/golden-serenity-link-bracelet/closeup.jpg",
+          "publicId": "jewelcraft/bracelets/golden-serenity-link-bracelet/closeup"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184116/jewelcraft/bracelets/golden-serenity-link-bracelet/lifestyle.jpg",
+          "publicId": "jewelcraft/bracelets/golden-serenity-link-bracelet/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Heritage Charm Pendant",
+      "slug": "golden-heritage-charm-pendant",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184117/jewelcraft/pendants/golden-heritage-charm-pendant/front.jpg",
+          "publicId": "jewelcraft/pendants/golden-heritage-charm-pendant/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184118/jewelcraft/pendants/golden-heritage-charm-pendant/side.jpg",
+          "publicId": "jewelcraft/pendants/golden-heritage-charm-pendant/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184118/jewelcraft/pendants/golden-heritage-charm-pendant/lifestyle.jpg",
+          "publicId": "jewelcraft/pendants/golden-heritage-charm-pendant/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Leaf Radiance Pendant",
+      "slug": "golden-leaf-radiance-pendant",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184119/jewelcraft/pendants/golden-leaf-radiance-pendant/front.jpg",
+          "publicId": "jewelcraft/pendants/golden-leaf-radiance-pendant/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184120/jewelcraft/pendants/golden-leaf-radiance-pendant/side.jpg",
+          "publicId": "jewelcraft/pendants/golden-leaf-radiance-pendant/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184120/jewelcraft/pendants/golden-leaf-radiance-pendant/lifestyle.jpg",
+          "publicId": "jewelcraft/pendants/golden-leaf-radiance-pendant/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Ruby Royal Filigree Pendant",
+      "slug": "ruby-royal-filigree-pendant",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184121/jewelcraft/pendants/ruby-royal-filigree-pendant/front.jpg",
+          "publicId": "jewelcraft/pendants/ruby-royal-filigree-pendant/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184122/jewelcraft/pendants/ruby-royal-filigree-pendant/side.jpg",
+          "publicId": "jewelcraft/pendants/ruby-royal-filigree-pendant/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184122/jewelcraft/pendants/ruby-royal-filigree-pendant/lifestyle.jpg",
+          "publicId": "jewelcraft/pendants/ruby-royal-filigree-pendant/lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Golden Dewdrop Solitaire Pendant",
+      "slug": "golden-dewdrop-solitaire-pendant",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184123/jewelcraft/pendants/golden-dewdrop-solitaire-pendant/front.jpg",
+          "publicId": "jewelcraft/pendants/golden-dewdrop-solitaire-pendant/front"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184124/jewelcraft/pendants/golden-dewdrop-solitaire-pendant/side.jpg",
+          "publicId": "jewelcraft/pendants/golden-dewdrop-solitaire-pendant/side"
+        },
+        {
+          "url": "https://res.cloudinary.com/paxzoudv/image/upload/v1796184125/jewelcraft/pendants/golden-dewdrop-solitaire-pendant/lifestyle.jpg",
+          "publicId": "jewelcraft/pendants/golden-dewdrop-solitaire-pendant/lifestyle"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
