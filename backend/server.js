@@ -20,11 +20,26 @@ import customRequestRoutes from "./routes/customRequestRoutes.js";
 
 const app = express();
 
-// ================= MIDDLEWARE =================
+// ================= CORS CONFIGURATION =================
+
+const allowedOrigins = [
+  "http://localhost:5173",
+  ...(process.env.FRONTEND_URL || "")
+    .split(",")
+    .map((url) => url.trim())
+    .filter(Boolean),
+];
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: (origin, callback) => {
+      // Allow requests without an Origin header (e.g. server-to-server)
+      if (!origin || allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+
+      return callback(new Error("Not allowed by CORS"));
+    },
   })
 );
 
@@ -33,24 +48,16 @@ app.use(express.json());
 // ================= CUSTOMER AND PUBLIC ROUTES =================
 
 app.use("/api/products", productRoutes);
-
 app.use("/api/upload", uploadRoutes);
-
 app.use("/api/auth", authRoutes);
-
 app.use("/api/orders", orderRoutes);
-
-// CUSTOMER + ADMIN CUSTOM JEWELLERY REQUEST ROUTES
 app.use("/api/custom-requests", customRequestRoutes);
 
 // ================= PROTECTED ADMIN ROUTES =================
 
 app.use("/api/admin", adminRoutes);
-
 app.use("/api/admin/products", adminProductRoutes);
-
 app.use("/api/admin/orders", adminOrderRoutes);
-
 app.use("/api/admin/customers", adminCustomerRoutes);
 
 // ================= ROOT API =================
@@ -67,7 +74,7 @@ app.get("/api/health", (req, res) => {
     message: "JewelCraft backend is running successfully!",
     database: "Connected",
     currency: "INR",
-    symbol: "₹",
+    symbol: "\u20B9",
   });
 });
 
