@@ -35,8 +35,8 @@ function AdminLayout({
     { label: "Dashboard", icon: LayoutDashboard, path: "/admin" },
     { label: "Products", icon: Package, path: "/admin/products" },
     { label: "Orders", icon: ShoppingBag, path: "/admin/orders" },
+    { label: "Custom Requests", icon: Gem, path: "/admin/custom-requests" },
     { label: "Customers", icon: Users, path: "/admin/customers" },
-    { label: "Settings", icon: Settings, path: "/admin/settings" },
     { label: "Settings", icon: Settings, path: "/admin/settings" },
   ];
 
