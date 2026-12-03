@@ -37,6 +37,7 @@ function AdminLayout({
     { label: "Orders", icon: ShoppingBag, path: "/admin/orders" },
     { label: "Customers", icon: Users, path: "/admin/customers" },
     { label: "Settings", icon: Settings, path: "/admin/settings" },
+    { label: "Settings", icon: Settings, path: "/admin/settings" },
   ];
 
   // Logout
